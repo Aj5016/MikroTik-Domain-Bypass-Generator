@@ -55,6 +55,3 @@ Bash
 You can edit the top of the script to change the default list name:
 
 set LIST_NAME=VPN_Bypass
-DOS
-
-set LIST_NAME=VPN_Bypass
